@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'tmdb' => [
+        'api' => env('TMDB_API_KEY'),
+        'access_token' => env('TMDB_ACCESS_TOKEN'),
+    ]
+
 ];
